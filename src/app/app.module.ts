@@ -1,3 +1,4 @@
+import { WelcomePopupComponent } from './welcome-popup/welcome-popup.component';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
@@ -91,6 +92,7 @@ import { WwLookupComponent } from './components/ww-lookup/ww-lookup.component';
     FilterRestrictedElementsPipe
   ],
   imports: [
+    WelcomePopupComponent,
     BrowserModule,
     AppRoutingModule,
     FormsModule,
