@@ -8,9 +8,9 @@ import { NgIf } from '@angular/common';
   template: `
     <div class="overlay" *ngIf="visible" (click)="close()">
       <div class="popup" role="dialog" aria-modal="true" (click)="$event.stopPropagation()">
-        <h2>Stimați utilizatori,</h2>
+        <h2>Stimați utilizatori</h2>
         <p>Vă informăm că platforma www.webverificari.ro nu mai primește actualizări și urmează să fie închisă.
-Începând cu mijlocul anului 2027, platforma oficială va fi www.atlasverificari.ro, care va prelua activitatea și va fi menținută și dezvoltată în continuare.
+Începând cu mijlocul anului 2027, platforma oficială va fi <a href="https://www.atlasverificari.ro" target="_blank" rel="noopener noreferrer">www.atlasverificari.ro</a>, care va prelua activitatea și va fi menținută și dezvoltată în continuare.
 Vă mulțumim pentru încrederea acordată și vă așteptăm pe noua platformă.</p>
         <button type="button" (click)="close()">OK</button>
       </div>
